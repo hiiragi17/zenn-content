@@ -6,7 +6,7 @@ topics: ["nextjs", "csp", "security", "googlemaps"]
 published: true
 ---
 
-この記事は『柊のSoro Advent Calendar 2026』、1日目の記事です。
+この記事は『柊のSoro Advent Calendar 2026』、3日目の記事です。
 正気じゃない。
 なんとか毎日投稿できればと思いますので、
 明日以降も興味があればお付き合いください。
