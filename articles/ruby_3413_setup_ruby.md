@@ -3,7 +3,7 @@ title: "Ruby 3.4.13に上げたら、CIがそのバージョンを知らなか�
 emoji: "💎"
 type: "tech"
 topics: ["ruby", "githubactions", "ci"]
-published: false
+published: true
 ---
 
 この記事は『柊のSoro Advent Calendar 2026』、4日目の記事です。
