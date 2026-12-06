@@ -13,7 +13,7 @@ published: true
 なんとか毎日投稿できればと思いますので、
 明日以降も興味があればお付き合いください。
 
-[柊のSoro Advent Calendar 2026](https://qiita.com/advent-calendar/2026/hiiragi_soro)
+https://qiita.com/advent-calendar/2026/hiiragi_soro
 
 ## 昨日上げたばかりなのに。
 
