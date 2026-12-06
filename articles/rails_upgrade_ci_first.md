@@ -6,7 +6,7 @@ topics: ["rails", "ruby", "githubactions", "個人開発"]
 published: true
 ---
 この記事は『柊のSoro Advent Calendar 2026』と『RUNTEQ Advent Calendar 2026』、
-どちらも6日目の記事です。
+どちらも6日目の記事です。  
 
 https://qiita.com/advent-calendar/2026/hiiragi_soro
 
