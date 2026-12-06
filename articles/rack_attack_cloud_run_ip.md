@@ -5,7 +5,7 @@ type: "tech"
 topics: ["rails", "rackattack", "cloudrun", "セキュリティ", "個人開発"]
 published: false
 ---
-この記事は『柊のSoro Advent Calendar 2026』の記事です。  
+この記事は『柊のSoro Advent Calendar 2026』、10日目の記事です。  
 正気じゃない。  
 なんとか毎日投稿できればと思いますので、明日以降も興味があればお付き合いください。
 https://qiita.com/advent-calendar/2026/hiiragi_soro
