@@ -6,10 +6,9 @@ topics: ["dependabot", "github", "個人開発", "セキュリティ"]
 published: true
 ---
 
-この記事は『柊のSoro Advent Calendar 2026』と、
-
 <!-- textlint-disable smarthr/prh-rules -->
 
+この記事は『柊のSoro Advent Calendar 2026』と、
 『開発をちょっと楽にしたTipsを投稿しよう！by DoctorNet Advent Calendar 2026』
 
 <!-- textlint-enable smarthr/prh-rules -->
