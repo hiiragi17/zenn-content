@@ -3,7 +3,7 @@ title: "Neonを5分おきに起こしたら、無料枠を溶かしかけた。"
 emoji: "💤"
 type: "tech"
 topics: ["neon", "cloudrun", "rails", "個人開発"]
-published: false
+published: true
 ---
 
 この記事は『柊のSoro Advent Calendar 2026』、8日目の記事です。
