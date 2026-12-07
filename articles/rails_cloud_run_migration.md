@@ -3,7 +3,7 @@ title: "Heroku代を減らしたくて、RailsをCloud Runに移した。"
 emoji: "🚚"
 type: "tech"
 topics: ["rails", "cloudrun", "githubactions", "neon", "個人開発"]
-published: false
+published: true
 ---
 
 この記事は『柊のSoro Advent Calendar 2026』、7日目の記事です。
