@@ -3,7 +3,7 @@ title: "口コミは保存できたのに、画面には空のカードが出た
 emoji: "🍵"
 type: "tech"
 topics: ["rails", "nextjs", "api", "msw", "個人開発"]
-published: false
+published: true
 ---
 
 この記事は『柊のSoro Advent Calendar 2026』、9日目の記事です。
