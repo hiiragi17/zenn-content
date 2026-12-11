@@ -3,7 +3,7 @@ title: "ログインの期限を7日にそろえた。でも、それだけで�
 emoji: "🔑"
 type: "tech"
 topics: ["nextjs", "rails", "authjs", "jwt", "個人開発"]
-published: false
+published: true
 ---
 この記事は『柊のSoro Advent Calendar 2026』、11日目の記事です。  
 正気じゃない。  
