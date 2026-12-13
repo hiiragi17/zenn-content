@@ -3,7 +3,7 @@ title: "Directions API を入れて、やめた話。"
 emoji: "🚶"
 type: "tech"
 topics: ["googlemaps", "rails", "nextjs", "個人開発"]
-published: false
+published: true
 ---
 この記事は『柊のSoro Advent Calendar 2026』、13日目の記事です。  
 正気じゃない。  
