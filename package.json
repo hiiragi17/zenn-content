@@ -24,7 +24,7 @@
   },
   "homepage": "https://github.com/hiiragi17/zenn-content#readme",
   "dependencies": {
-    "zenn-cli": "^0.5.18"
+    "zenn-cli": "^0.5.19"
   },
   "devDependencies": {
     "@textlint/config-loader": "16.1.4",
