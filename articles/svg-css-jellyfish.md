@@ -6,7 +6,7 @@ topics: ["svg", "css", "react", "個人開発"]
 published: true
 ---
 
-この記事は『柊のSoro Advent Calendar 2026』、17日目の記事です。  
+この記事は『柊のSoro Advent Calendar 2026』、19日目の記事です。  
 正気じゃない。  
 なんとか毎日投稿できればと思いますので、明日以降も興味があればお付き合いください。
 https://qiita.com/advent-calendar/2026/hiiragi_soro
