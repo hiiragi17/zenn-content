@@ -31,7 +31,7 @@ https://qiita.com/hiiragi_en17/items/2e511b893d7bcd76d2f5
 
 https://jellyfish-election.vercel.app/tank
 
-![](https://static.zenn.studio/user-upload/a22fc079cce6-20261219.gif)
+![](https://static.zenn.studio/user-upload/15f2d5abb66c-20261219.gif)
 
 えっ誰得……？
 って感じの機能ですが。
