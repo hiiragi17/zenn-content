@@ -3,7 +3,7 @@ title: "音声ファイルゼロで水槽の音を作る：Web Audio APIで水�
 emoji: "🎛️"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["webaudioapi", "javascript", "typescript", "個人開発"]
-published: false
+published: true
 ---
 
 この記事は『柊のSoro Advent Calendar 2026』、21日目の記事です。  
