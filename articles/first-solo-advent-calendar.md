@@ -2,7 +2,7 @@
 title: "初めてソロベントカレンダーをやってみて。"
 emoji: "🎄"
 type: "idea" # tech: 技術記事 / idea: アイデア
-topics: []
+topics: ["claudecode", "ai", "個人開発", "振り返り", "ポエム"]
 published: true
 ---
 
